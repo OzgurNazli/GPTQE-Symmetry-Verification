@@ -52,8 +52,8 @@ CUDA-Q is **Linux-only** (works on WSL2 and Google Colab). On Windows, run
 inside WSL2 or Colab.
 
 ```bash
-git clone https://github.com/ozgurnazli/gptqe-symmetry
-cd gptqe-symmetry
+git clone https://github.com/OzgurNazli/GPTQE-Symmetry-Verification
+cd GPTQE-Symmetry-Verification
 
 # everything except CUDA-Q:
 pip install -e .
